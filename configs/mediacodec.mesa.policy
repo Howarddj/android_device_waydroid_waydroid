@@ -3,3 +3,13 @@ kcmp: 1
 sched_getaffinity: 1
 sysinfo: 1
 mkdirat: 1
+# Required by nvidia-prolapse gralloc (NVK / Rust RM)
+eventfd2: 1
+poll: 1
+ppoll: 1
+getdents64: 1
+statx: 1
+fcntl: 1
+getrandom: 1
+dup3: 1
+rt_sigprocmask: 1
